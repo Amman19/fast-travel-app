@@ -1,0 +1,295 @@
+{
+  "campus": "FAST Campus",
+  "stops": [
+    {
+      "id": "peoples-colony",
+      "name": "Peoples Colony",
+      "x": 40,
+      "y": 250
+    },
+    {
+      "id": "madina-town",
+      "name": "Madina Town",
+      "x": 95,
+      "y": 200
+    },
+    {
+      "id": "millat-chowk",
+      "name": "Millat Chowk",
+      "x": 140,
+      "y": 188
+    },
+    {
+      "id": "canal-road",
+      "name": "Canal Road",
+      "x": 190,
+      "y": 140
+    },
+    {
+      "id": "chiniot-road",
+      "name": "Chiniot Road",
+      "x": 245,
+      "y": 100
+    },
+    {
+      "id": "fast-campus",
+      "name": "FAST Campus",
+      "x": 300,
+      "y": 50
+    },
+    {
+      "id": "jinnah-colony",
+      "name": "Jinnah Colony",
+      "x": 30,
+      "y": 120
+    },
+    {
+      "id": "gulistan-colony",
+      "name": "Gulistan Colony",
+      "x": 60,
+      "y": 300
+    },
+    {
+      "id": "d-ground",
+      "name": "D Ground",
+      "x": 110,
+      "y": 140
+    },
+    {
+      "id": "kohinoor-city",
+      "name": "Kohinoor City",
+      "x": 150,
+      "y": 120
+    },
+    {
+      "id": "susan-road",
+      "name": "Susan Road",
+      "x": 130,
+      "y": 260
+    },
+    {
+      "id": "sargodha-road",
+      "name": "Sargodha Road",
+      "x": 220,
+      "y": 190
+    },
+    {
+      "id": "gm-abad",
+      "name": "Ghulam Muhammad Abad",
+      "x": 120,
+      "y": 320
+    },
+    {
+      "id": "faisal-hospital",
+      "name": "Faisal Hospital",
+      "x": 200,
+      "y": 260
+    },
+    {
+      "id": "clock-tower",
+      "name": "Clock Tower",
+      "x": 80,
+      "y": 60
+    },
+    {
+      "id": "jhang-road",
+      "name": "Jhang Road",
+      "x": 170,
+      "y": 60
+    }
+  ],
+  "famousPlaces": [
+    {
+      "name": "Ghanta Ghar (Clock Tower)",
+      "stopId": "clock-tower"
+    },
+    {
+      "name": "Faisal Hospital",
+      "stopId": "faisal-hospital"
+    },
+    {
+      "name": "D Ground market",
+      "stopId": "d-ground"
+    }
+  ],
+  "buses": [
+    {
+      "number": "12",
+      "stops": [
+        "peoples-colony",
+        "madina-town",
+        "millat-chowk",
+        "canal-road",
+        "chiniot-road",
+        "fast-campus"
+      ],
+      "offsets": [
+        0,
+        6,
+        12,
+        19,
+        27,
+        35
+      ],
+      "departures": [
+        "07:15",
+        "07:45",
+        "08:15",
+        "08:45"
+      ],
+      "returns": [
+        "16:30",
+        "17:30"
+      ],
+      "driver": {
+        "name": "Imran Khalid",
+        "phone": "03011110012"
+      }
+    },
+    {
+      "number": "7",
+      "stops": [
+        "jinnah-colony",
+        "peoples-colony",
+        "d-ground",
+        "kohinoor-city",
+        "canal-road",
+        "fast-campus"
+      ],
+      "offsets": [
+        0,
+        7,
+        14,
+        20,
+        28,
+        37
+      ],
+      "departures": [
+        "07:45",
+        "08:30"
+      ],
+      "returns": [
+        "16:45"
+      ],
+      "driver": {
+        "name": "Tariq Mehmood",
+        "phone": "03011110007"
+      }
+    },
+    {
+      "number": "21",
+      "stops": [
+        "gulistan-colony",
+        "peoples-colony",
+        "susan-road",
+        "sargodha-road",
+        "fast-campus"
+      ],
+      "offsets": [
+        0,
+        8,
+        16,
+        25,
+        38
+      ],
+      "departures": [
+        "07:57",
+        "08:40"
+      ],
+      "returns": [
+        "16:30",
+        "17:15"
+      ],
+      "driver": {
+        "name": "Shahid Iqbal",
+        "phone": "03011110021"
+      }
+    },
+    {
+      "number": "4",
+      "stops": [
+        "gulistan-colony",
+        "gm-abad",
+        "faisal-hospital",
+        "fast-campus"
+      ],
+      "offsets": [
+        0,
+        9,
+        18,
+        33
+      ],
+      "departures": [],
+      "returns": [],
+      "driver": {
+        "name": "Naveed Akhtar",
+        "phone": "03011110004"
+      }
+    },
+    {
+      "number": "18",
+      "stops": [
+        "jinnah-colony",
+        "clock-tower",
+        "jhang-road",
+        "fast-campus"
+      ],
+      "offsets": [
+        0,
+        10,
+        18,
+        30
+      ],
+      "departures": [
+        "07:30",
+        "08:10"
+      ],
+      "returns": [
+        "16:40"
+      ],
+      "driver": {
+        "name": "Kashif Ali",
+        "phone": "03011110018"
+      }
+    }
+  ],
+  "announcements": [
+    {
+      "id": "a1",
+      "title": "Route 7 timing change",
+      "body": "From Monday the 8:00 AM bus leaves at 7:50 AM.",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "a2",
+      "title": "Bus 4 not running this week",
+      "body": "Bus 4 is in the workshop. Students on this route can take Bus 21 from Gulistan Colony.",
+      "date": "2026-11-26"
+    },
+    {
+      "id": "a3",
+      "title": "Friday shuttle registration",
+      "body": "Register in the app by Thursday 6 PM to get a seat on the Friday shuttle.",
+      "date": "2026-11-24"
+    }
+  ],
+  "users": [
+    {
+      "roll": "24F-0001",
+      "name": "Ayesha Khan",
+      "mobile": "03001234567",
+      "passwordEnv": "DEMO_STUDENT_PASSWORD",
+      "hostel": true,
+      "role": "student"
+    },
+    {
+      "roll": "00T-0001",
+      "name": "Transport Office",
+      "mobile": "03007654321",
+      "passwordEnv": "DEMO_ADMIN_PASSWORD",
+      "hostel": false,
+      "role": "admin"
+    }
+  ],
+  "_note": "Test data. Drivers, phone numbers and accounts are made up for testing; they are not real people."
+}
